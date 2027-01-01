@@ -6,7 +6,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-cosmicfi.net-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cosmicfi.net)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Cosmic--fi-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Cosmic-fi)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Cosmic--fi-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/Cosmic_fi)
 
 </div>
 <br />
